@@ -236,3 +236,20 @@ author_profile: true
     <footer>Les Démons <cite style="font-style: normal;"><strong>Fiodor Dostoïevski</strong></cite></footer>
   </blockquote>
 </div>
+
+<div style="text-align: right; margin: 2rem 0;">
+  <blockquote style="border-left: none">
+    <p>In Hertford, Hereford, and Hampshire, hurricanes hardly happen.</p>
+    <footer style="font-style: normal;">
+      <strong>Eliza Doolittle</strong> (Audrey Hepburn)
+      <cite style="font-style: normal;"><em>My Fair Lady</em> (George Cukor)</cite>
+    </footer>
+  </blockquote>
+</div>
+
+<div style="text-align: left; margin: 2rem 0;">
+  <blockquote style="border-left: none">
+    <p>I ask you to pass through life at my side—to be my second self, and best earthly companion.</p>
+    <footer>Jane Eyre <cite style="font-style: normal;"><strong>Charlotte Brontë</strong></cite></footer>
+  </blockquote>
+</div>

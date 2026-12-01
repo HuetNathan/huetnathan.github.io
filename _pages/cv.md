@@ -25,9 +25,12 @@ Education
 
 Research Experience
 ======
-* December 2024 - present: <strong>Postdoctoral researcher</strong>, Ca' Foscari University, Venice, Statistical Methods for Data-centric Environmental Studies, under the supervision of Ilaria Prosdocimi.
+* December 2026 - present: <strong>Postdoctoral researcher</strong>, University of Padova, Padova, <em>Analytical derivation of limit statistical distributions for
+extreme precipitation induced by different atmospheric processes</em>, under the supervision of Francesco Marra.
 
-* October 2021 - November 2024: <strong>PhD student</strong>, Telecom Paris, Institut Polytechnique de Paris, Palaiseau, Statistical learning for multivariate and functional extremes, under the supervision of Stephan Clémençon and Anne Sabourin.
+* December 2024 - November 2026: <strong>Postdoctoral researcher</strong>, Ca' Foscari University, Venice, <em>Statistical Methods for Data-centric Environmental Studies</em>, under the supervision of Ilaria Prosdocimi.
+
+* October 2021 - November 2024: <strong>PhD student</strong>, Telecom Paris, Institut Polytechnique de Paris, Palaiseau, <em>Statistical learning for multivariate and functional extremes</em>, under the supervision of Stephan Clémençon and Anne Sabourin.
 
 * June 2022: <strong>MLSS^N</strong>, Faculty of Management and Social Communication, Jagiellonian University, Kraków, Machine Learning and Neurosciences Summer School.
 
