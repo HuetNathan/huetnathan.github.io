@@ -253,3 +253,14 @@ author_profile: true
     <footer>Jane Eyre <cite style="font-style: normal;"><strong>Charlotte Brontë</strong></cite></footer>
   </blockquote>
 </div>
+
+<div style="text-align: right; margin: 2rem 0;">
+  <blockquote style="border-left: none">
+    <p>-Now why would want to leave?<br>
+    -Too much harmony.</p>
+    <footer style="font-style: normal;">
+      <strong>Brenda/Debby</strong> (CCH Pounder/Christine Kaufmann)
+      <cite style="font-style: normal;"><em>Bagdad Café</em> (Percy Adlon)</cite>
+    </footer>
+  </blockquote>
+</div>
